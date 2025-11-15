@@ -14,7 +14,7 @@ export function OrderSummary({ cart, deliveryOptions }) {
         return (
           <div key={cartItem.productId} className="cart-item-container">
             <div className="delivery-date">
-              Delivery date: {dayjs(selectedDeliveryOption.estimatedDeliveryTimeMS)
+              Delivery date: {dayjs(selectedDeliveryOption.estimatedDeliveryTimeMs)
                 .format('dddd, MMMM D')}
             </div>
 
